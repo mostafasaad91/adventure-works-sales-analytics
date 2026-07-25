@@ -19,7 +19,7 @@ questions** along the way.
 | Data source | SQL Server 2022 (AdventureWorks2022) | 72-table OLTP database, restored from official `.bak` |
 | Analysis | T-SQL (window functions, CTEs, views) | Exploration, profitability, cohort/RFM base data, star-schema views |
 | Advanced analytics | Python — pandas, scikit-learn, matplotlib/seaborn | RFM customer segmentation (KMeans), cohort retention, market basket analysis |
-| Visualization | Power BI (PBIP project format) | 4-page interactive dashboard on a star schema, DAX time intelligence |
+| Visualization | Power BI (PBIP project format) | 6-page interactive dashboard on a star schema, DAX time intelligence |
 
 ## Project structure
 
