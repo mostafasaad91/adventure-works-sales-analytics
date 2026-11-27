@@ -115,7 +115,7 @@ Store Revenue = CALCULATE([Total Revenue], FactSales[OnlineOrderFlag] = FALSE())
 ## المرحلة 5 — اللمسات
 - **Format → Report theme**: اختار theme موحد
 - امسح الـ gridlines الزايدة، وحّد الفونت
-- احفظ الملف هنا: `adventureworks-analysis/powerbi/adventureworks_dashboard.pbix`
+- احفظ الملف هنا: `adventure-works-sales-analytics/powerbi/adventureworks_dashboard.pbix`
 
 ## ملاحظات
 - استبعد يونيو 2014 من الـ visuals الزمنية (شهر ناقص): فلتر على مستوى الصفحة

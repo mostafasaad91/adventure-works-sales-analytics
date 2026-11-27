@@ -24,7 +24,7 @@ questions** along the way.
 ## Project structure
 
 ```
-adventureworks-analysis/
+adventure-works-sales-analytics/
 ├── sql/
 │   ├── 01_schema_exploration.sql       # table map, row counts, key relationships
 │   ├── 02_data_profiling.sql           # quality checks: nulls, duplicates, date ranges, outliers
